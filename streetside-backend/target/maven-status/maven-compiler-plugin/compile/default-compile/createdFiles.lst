@@ -1,0 +1,8 @@
+com\streetside\backend\controller\StreetPointController.class
+com\streetside\backend\domain\StreetPoint$StreetPointBuilder.class
+com\streetside\backend\repository\StreetPointRepository.class
+com\streetside\backend\dto\PointRegisterRequest.class
+com\streetside\backend\BackendApplication.class
+com\streetside\backend\domain\PointType.class
+com\streetside\backend\service\StreetPointService.class
+com\streetside\backend\domain\StreetPoint.class
